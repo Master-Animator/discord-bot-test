@@ -1,0 +1,936 @@
+[2025-11-05 22:31:05] [INFO    ] discord.client: logging in using static token
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET https://discord.com/api/v10/users/@me with None has returned 200
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET /users/@me has found its initial rate limit bucket hash (78bb8553d9352a5a2f89f9def401287a).
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET https://discord.com/api/v10/users/@me has received {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None, 'mfa_enabled': True, 'locale': 'en-US', 'premium_type': 0, 'email': None, 'verified': True, 'bio': ''}
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET https://discord.com/api/v10/oauth2/applications/@me with None has returned 200
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET /oauth2/applications/@me has found its initial rate limit bucket hash (d28a133af187e91d71d96a223467ce49).
+[2025-11-05 22:31:06] [DEBUG   ] discord.http: GET https://discord.com/api/v10/oauth2/applications/@me has received {'id': '1435576831255515236', 'name': 'Test_bot_bit', 'icon': '5480e038198de3f1fc885fa87cd99dd3', 'description': 'this is my test bot boy', 'type': None, 'bot': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'summary': '', 'is_monetized': False, 'is_verified': False, 'is_discoverable': False, 'bot_public': True, 'bot_require_code_grant': False, 'install_params': {'scopes': ['applications.commands'], 'permissions': '0'}, 'integration_types_config': {'0': {'oauth2_install_params': {'scopes': ['applications.commands'], 'permissions': '0'}}, '1': {'oauth2_install_params': {'scopes': ['applications.commands'], 'permissions': '0'}}}, 'verify_key': '36e96c419dc0ba6f1bfce1584bcfb5bfebe04c1f92a5f347b57f55a682b3f89b', 'flags': 565248, 'hook': True, 'storefront_available': False, 'redirect_uris': [], 'interactions_endpoint_url': None, 'role_connections_verification_url': None, 'owner': {'id': '1238128155802337354', 'username': 'master.animator', 'avatar': '174c1e4e12bc7051bb9b16c5ae183233', 'discriminator': '0', 'public_flags': 128, 'flags': 128, 'banner': None, 'accent_color': 11731151, 'global_name': 'Master Animator', 'avatar_decoration_data': {'asset': 'a_617f585217021efeae67deda61fdc595', 'sku_id': '1423746348905136170', 'expires_at': 1767315600}, 'collectibles': None, 'display_name_styles': None, 'banner_color': '#b300cf', 'clan': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'primary_guild': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}}, 'approximate_guild_count': 0, 'approximate_user_install_count': 0, 'approximate_user_authorization_count': 0, 'interactions_event_types': [], 'interactions_version': 1, 'explicit_content_filter': 0, 'rpc_application_state': 0, 'store_application_state': 1, 'verification_state': 1, 'integration_public': True, 'integration_require_code_grant': False, 'discoverability_state': 1, 'discovery_eligibility_flags': 2276, 'monetization_state': 1, 'verification_eligibility_flags': 123804, 'monetization_eligibility_flags': 247524, 'bot_approximate_guild_count': 1, 'team': None, 'internal_guild_restriction': 2, 'approved_consoles': [], 'pricing_localization_strategy': 'localized_price_sets'}
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway.discord.gg/
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-b-9g9h",{"micros":0.0}]']}}
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: Shard ID None has sent the IDENTIFY payload.
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'READY', 's': 1, 'op': 0, 'd': {'v': 10, 'user_settings': {}, 'user': {'verified': True, 'username': 'Test_bot_bit', 'primary_guild': None, 'mfa_enabled': True, 'id': '1435576831255515236', 'global_name': None, 'flags': 0, 'email': None, 'discriminator': '4893', 'clan': None, 'bot': True, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'session_type': 'normal', 'session_id': '558fdd2cecf1cd2c03ff71df8df13c05', 'resume_gateway_url': 'wss://gateway-us-east1-b.discord.gg', 'relationships': [], 'private_channels': [], 'presences': [], 'guilds': [{'unavailable': True, 'id': '1242103689230159935'}], 'guild_join_requests': [], 'geo_ordered_rtc_regions': ['india', 'dubai', 'hongkong', 'saudi-arabia', 'singapore'], 'game_relationships': [], 'auth': {}, 'application': {'id': '1435576831255515236', 'flags': 565248}, '_trace': ['["gateway-prd-arm-us-east1-b-9g9h",{"micros":154796,"calls":["id_created",{"micros":536,"calls":[]},"session_lookup_time",{"micros":2002,"calls":[]},"session_lookup_finished",{"micros":10,"calls":[]},"discord-sessions-prd-2-106",{"micros":151806,"calls":["start_session",{"micros":128789,"calls":["discord-api-rpc-8456676c8-qgnrc",{"micros":63234,"calls":["get_user",{"micros":5686},"get_guilds",{"micros":24179},"send_scheduled_deletion_message",{"micros":25},"guild_join_requests",{"micros":3},"authorized_ip_coro",{"micros":12},"pending_payments",{"micros":49677},"apex_experiments",{"micros":3729},"user_activities",{"micros":6},"played_application_ids",{"micros":10},"linked_users",{"micros":4}]}]},"starting_guild_connect",{"micros":35,"calls":[]},"presence_started",{"micros":6896,"calls":[]},"guilds_started",{"micros":162,"calls":[]},"lobbies_started",{"micros":1,"calls":[]},"guilds_connect",{"micros":2,"calls":[]},"presence_connect",{"micros":15895,"calls":[]},"connect_finished",{"micros":15904,"calls":[]},"build_ready",{"micros":15,"calls":[]},"clean_ready",{"micros":2,"calls":[]},"optimize_ready",{"micros":0,"calls":[]},"split_ready",{"micros":1,"calls":[]}]}]}]']}}
+[2025-11-05 22:31:07] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:07] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 558fdd2cecf1cd2c03ff71df8df13c05).
+[2025-11-05 22:31:07] [DEBUG   ] discord.client: Dispatching event connect
+[2025-11-05 22:31:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_CREATE', 's': 2, 'op': 0, 'd': {'icon': None, 'application_id': None, 'afk_channel_id': None, 'moderator_reporting': None, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'banner': None, 'inventory_settings': None, 'latest_onboarding_question_id': None, 'profile': None, 'premium_features': None, 'region': 'deprecated', 'max_video_channel_users': 25, 'discovery_splash': None, 'large': False, 'stage_instances': [], 'premium_progress_bar_enabled': True, 'id': '1242103689230159935', 'embedded_activities': [], 'splash': None, 'lazy': True, 'name': "Master Animator's server", 'afk_timeout': 300, 'stickers': [], 'system_channel_id': None, 'nsfw_level': 0, 'owner_configured_content_level': None, 'threads': [], 'max_members': 25000000, 'rules_channel_id': None, 'vanity_url_code': None, 'soundboard_sounds': [], 'verification_level': 0, 'mfa_level': 0, 'guild_scheduled_events': [], 'description': None, 'default_message_notifications': 0, 'application_command_counts': {}, 'presences': [], 'roles': [{'version': 1716210996782, 'unicode_emoji': None, 'tags': {}, 'position': 0, 'permissions': '2248473465835073', 'name': '@everyone', 'mentionable': False, 'managed': False, 'id': '1242103689230159935', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036943, 'unicode_emoji': None, 'tags': {'bot_id': '755582602366287882'}, 'position': 8, 'permissions': '412317248576', 'name': 'SnipeBot', 'mentionable': False, 'managed': True, 'id': '1279048195040608280', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036939, 'unicode_emoji': None, 'tags': {'bot_id': '235148962103951360'}, 'position': 7, 'permissions': '2088234230', 'name': 'carl-bot', 'mentionable': False, 'managed': True, 'id': '1281214439474855990', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036948, 'unicode_emoji': None, 'tags': {}, 'position': 10, 'permissions': '2108859006582783', 'name': 'Lovely onii chan', 'mentionable': False, 'managed': False, 'id': '1281218983801917534', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 16409343}, 'color': 16409343}, {'version': 1762362036937, 'unicode_emoji': None, 'tags': {}, 'position': 6, 'permissions': '17179869184', 'name': "Hokage's wifeyy", 'mentionable': False, 'managed': False, 'id': '1281219050583887984', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 7419530}, 'color': 7419530}, {'version': 1762362036933, 'unicode_emoji': None, 'tags': {}, 'position': 5, 'permissions': '0', 'name': '3', 'mentionable': False, 'managed': False, 'id': '1281219089771266058', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036926, 'unicode_emoji': None, 'tags': {}, 'position': 4, 'permissions': '0', 'name': '4', 'mentionable': False, 'managed': False, 'id': '1281221548224675993', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036945, 'unicode_emoji': None, 'tags': {}, 'position': 9, 'permissions': '1721826618638327', 'name': 'Gay but how he dating ahana?🤔', 'mentionable': False, 'managed': False, 'id': '1304445463612625046', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 15277667}, 'color': 15277667}, {'version': 1762362036922, 'unicode_emoji': None, 'tags': {'bot_id': '1268601574599426069'}, 'position': 3, 'permissions': '67584', 'name': 'Mitra', 'mentionable': False, 'managed': True, 'id': '1315895089117007887', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036952, 'unicode_emoji': None, 'tags': {}, 'position': 11, 'permissions': '0', 'name': 'One above all', 'mentionable': False, 'managed': False, 'id': '1316039653199183922', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 15844367}, 'color': 15844367}, {'version': 1762362036918, 'unicode_emoji': None, 'tags': {'bot_id': '408785106942164992'}, 'position': 2, 'permissions': '277025754184', 'name': 'OwO', 'mentionable': False, 'managed': True, 'id': '1322865799664242774', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1741831863988, 'unicode_emoji': None, 'tags': {'bot_id': '1349562808131518494'}, 'position': 1, 'permissions': '8590395469', 'name': 'Beloved Generator', 'mentionable': False, 'managed': True, 'id': '1349565395152928885', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036954, 'unicode_emoji': None, 'tags': {'bot_id': '1435576831255515236'}, 'position': 12, 'permissions': '8', 'name': 'Test_bot_bit', 'mentionable': False, 'managed': True, 'id': '1435578903908323432', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}], 'channels': [{'version': 1716210996797, 'type': 4, 'position': 0, 'permission_overwrites': [], 'name': 'Text Channels', 'id': '1242103689687203941', 'flags': 0}, {'version': 1716210996804, 'type': 4, 'position': 0, 'permission_overwrites': [], 'name': 'Voice Channels', 'id': '1242103689687203942', 'flags': 0}, {'version': 1716210996839, 'user_limit': 0, 'type': 2, 'status': None, 'rtc_region': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [], 'parent_id': '1242103689687203942', 'name': 'General', 'last_message_id': '1316033767600554075', 'id': '1242103689687203944', 'icon_emoji': {'name': '🎙️', 'id': None}, 'flags': 0, 'bitrate': 64000}, {'version': 1731069197351, 'type': 4, 'position': 1, 'permission_overwrites': [], 'name': 'Content', 'id': '1304423499678355486', 'flags': 0}, {'version': 1735458554139, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 1, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'mitra-house', 'last_message_id': '1349566146797633597', 'id': '1315895254586621972', 'flags': 0}, {'version': 1735468002212, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'ganeral', 'last_pin_timestamp': '2024-12-29T10:26:42+00:00', 'last_message_id': '1435675257146048746', 'id': '1322833758176546866', 'flags': 0}, {'version': 1735458993380, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 4, 'permission_overwrites': [], 'parent_id': '1304423499678355486', 'name': 'owo', 'last_message_id': '1322877683368988702', 'id': '1322835638751596704', 'flags': 0}, {'version': 1740066612608, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 5, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'co-ordle', 'last_pin_timestamp': '2025-02-20T15:50:12+00:00', 'last_message_id': '1435509428060291152', 'id': '1342161212929998941', 'flags': 0}, {'version': 1741831897700, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 6, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'ai-gen', 'last_message_id': '1356288613846880298', 'id': '1349565536689852427', 'flags': 0}, {'version': 1742030116377, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 7, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'snowy-house', 'last_message_id': '1391868596011008063', 'id': '1350396926213750844', 'flags': 0}], 'premium_tier': 0, 'activity_instances': [], 'public_updates_channel_id': None, 'safety_alerts_channel_id': None, 'member_count': 10, 'max_stage_video_channel_users': 50, 'emojis': [], 'incidents_data': None, 'premium_subscription_count': 0, 'owner_id': '1238128155802337354', 'system_channel_flags': 0, 'preferred_locale': 'en-US', 'explicit_content_filter': 0, 'voice_states': [], 'nsfw': False, 'version': 1744956096337, 'home_header': None, 'members': [{'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'hub_type': None, 'features': [], 'unavailable': False}}
+[2025-11-05 22:31:07] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_MEMBERS_CHUNK', 's': 3, 'op': 0, 'd': {'nonce': '14a6774f05b1cdcbdb6e9122e4276928', 'members': [{'user': {'username': 'Carl-bot', 'public_flags': 65536, 'primary_guild': None, 'id': '235148962103951360', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '1536', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'ed3dac3b6e7a851df781632a4295fcb9'}, 'roles': ['1281214439474855990'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-09-05T11:28:46.284000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'OwO', 'public_flags': 65536, 'primary_guild': None, 'id': '408785106942164992', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '8456', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '1a449430e3a9a830efebb8c57917f943'}, 'roles': ['1322865799664242774'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-12-29T09:56:24.376000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'SnipeBot', 'public_flags': 65536, 'primary_guild': None, 'id': '755582602366287882', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '3414', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '6cb66be3b798ef385d142f73ec26bcf9'}, 'roles': ['1279048195040608280'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-08-30T12:00:53.354000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Co-ordle', 'public_flags': 65536, 'primary_guild': None, 'id': '1071892566158614608', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '0970', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '9fc5be0f6b9a447826e2f70abda888c8'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-02-20T15:48:51.727000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Mitra', 'public_flags': 0, 'primary_guild': None, 'id': '1268601574599426069', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '2407', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'e7b191840c9b5be363b651c57f5723c3'}, 'roles': ['1315895089117007887'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-12-10T04:17:17.486000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Snowella', 'public_flags': 65536, 'primary_guild': None, 'id': '1313059697418309702', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '3770', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '0f24b1849318e25a94b3a5bcfb13e189'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-15T09:19:23.164000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Pictora', 'public_flags': 0, 'primary_guild': None, 'id': '1327998539183165523', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '6436', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '1ff5838bd093a1287be134ed15ef4806'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-26T03:14:22.310108+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Beloved Generator', 'public_flags': 0, 'primary_guild': None, 'id': '1349562808131518494', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '9222', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': None}, 'roles': ['1349565395152928885'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-13T02:11:04.003000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'guild_id': '1242103689230159935', 'chunk_index': 0, 'chunk_count': 1}}
+[2025-11-05 22:31:08] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:08] [DEBUG   ] discord.state: Processed a chunk for 10 members in guild ID 1242103689230159935.
+[2025-11-05 22:31:09] [DEBUG   ] discord.client: Dispatching event guild_available
+[2025-11-05 22:31:09] [DEBUG   ] discord.client: Dispatching event ready
+[2025-11-05 22:31:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'TYPING_START', 's': 4, 'op': 0, 'd': {'user_id': '1238128155802337354', 'timestamp': 1762362078, 'member': {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:19] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:19] [DEBUG   ] discord.client: Dispatching event typing
+[2025-11-05 22:31:19] [DEBUG   ] discord.client: Dispatching event raw_typing
+[2025-11-05 22:31:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'TYPING_START', 's': 5, 'op': 0, 'd': {'user_id': '1238128155802337354', 'timestamp': 1762362086, 'member': {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:27] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:27] [DEBUG   ] discord.client: Dispatching event typing
+[2025-11-05 22:31:27] [DEBUG   ] discord.client: Dispatching event raw_typing
+[2025-11-05 22:31:40] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'TYPING_START', 's': 6, 'op': 0, 'd': {'user_id': '1238128155802337354', 'timestamp': 1762362099, 'member': {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:40] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:40] [DEBUG   ] discord.client: Dispatching event typing
+[2025-11-05 22:31:40] [DEBUG   ] discord.client: Dispatching event raw_typing
+[2025-11-05 22:31:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 7, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T17:01:43.558000+00:00', 'pinned': False, 'nonce': '1435675460884234240', 'mentions': [{'username': 'Co-ordle', 'public_flags': 65536, 'primary_guild': None, 'member': {'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-02-20T15:48:51.727000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1071892566158614608', 'global_name': None, 'display_name_styles': None, 'discriminator': '0970', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '9fc5be0f6b9a447826e2f70abda888c8'}], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435675461400399983', 'flags': 0, 'embeds': [], 'edited_timestamp': None, 'content': 'test set_role <@1071892566158614608> carl-bot', 'components': [], 'channel_type': 0, 'channel_id': '1322833758176546866', 'author': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'discriminator': '0', 'collectibles': None, 'clan': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:44] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:44] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 22:31:44] [DEBUG   ] discord.client: Dispatching event command
+[2025-11-05 22:31:45] [DEBUG   ] discord.http: PUT https://discord.com/api/v10/guilds/1242103689230159935/members/1071892566158614608/roles/1281214439474855990 with None has returned 403
+[2025-11-05 22:31:45] [DEBUG   ] discord.http: PUT /guilds/{guild_id}/members/{user_id}/roles/{role_id} has found its initial rate limit bucket hash (b0bb9027ff6ae0c9619c2719f4a24de5).
+[2025-11-05 22:31:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 8, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T17:01:45.436000+00:00', 'pinned': False, 'nonce': '17461402223844972287', 'mentions': [], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435675469277302905', 'flags': 0, 'embeds': [], 'edited_timestamp': None, 'content': 'there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions', 'components': [], 'channel_type': 0, 'channel_id': '1322833758176546866', 'author': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'discriminator': '4893', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:45] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:45] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 22:31:46] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages with {"content":"there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions","components":[],"nonce":"17461402223844972287","enforce_nonce":true,"tts":false} has returned 200
+[2025-11-05 22:31:46] [DEBUG   ] discord.http: POST /channels/{channel_id}/messages has found its initial rate limit bucket hash (3df15bae86f6647dd4dfcbd5c6949480).
+[2025-11-05 22:31:46] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages has received {'type': 0, 'content': 'there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:01:45.436000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675469277302905', 'channel_id': '1322833758176546866', 'author': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'nonce': '17461402223844972287'}
+[2025-11-05 22:31:46] [DEBUG   ] discord.client: Dispatching event command_completion
+[2025-11-05 22:31:47] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_REACTION_ADD', 's': 9, 'op': 0, 'd': {'user_id': '1435576831255515236', 'type': 0, 'message_id': '1435675469277302905', 'message_author_id': '1435576831255515236', 'member': {'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'emoji': {'name': '🍆', 'id': None}, 'channel_id': '1322833758176546866', 'burst': False, 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:47] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:47] [DEBUG   ] discord.client: Dispatching event raw_reaction_add
+[2025-11-05 22:31:47] [DEBUG   ] discord.client: Dispatching event reaction_add
+[2025-11-05 22:31:47] [DEBUG   ] discord.http: PUT https://discord.com/api/v10/channels/1322833758176546866/messages/1435675469277302905/reactions/%F0%9F%8D%86/@me with None has returned 204
+[2025-11-05 22:31:47] [DEBUG   ] discord.http: PUT /channels/{channel_id}/messages/{message_id}/reactions/{emoji}/@me has found its initial rate limit bucket hash (acca06189c86c292e9013a444ec3184d).
+[2025-11-05 22:31:47] [DEBUG   ] discord.http: A rate limit bucket (acca06189c86c292e9013a444ec3184d) has been exhausted. Pre-emptively rate limiting...
+[2025-11-05 22:31:47] [DEBUG   ] discord.http: PUT https://discord.com/api/v10/channels/1322833758176546866/messages/1435675469277302905/reactions/%F0%9F%8D%86/@me has received 
+[2025-11-05 22:31:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 9.
+[2025-11-05 22:31:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:31:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'TYPING_START', 's': 10, 'op': 0, 'd': {'user_id': '1238128155802337354', 'timestamp': 1762362111, 'member': {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:52] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:52] [DEBUG   ] discord.client: Dispatching event typing
+[2025-11-05 22:31:52] [DEBUG   ] discord.client: Dispatching event raw_typing
+[2025-11-05 22:31:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 11, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T17:01:55.686000+00:00', 'pinned': False, 'nonce': '1435675511425597440', 'mentions': [], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435675512268783677', 'flags': 0, 'embeds': [], 'edited_timestamp': None, 'content': 'test purr 5', 'components': [], 'channel_type': 0, 'channel_id': '1322833758176546866', 'author': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'discriminator': '0', 'collectibles': None, 'clan': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:56] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:56] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 22:31:56] [DEBUG   ] discord.client: Dispatching event command
+[2025-11-05 22:31:56] [DEBUG   ] discord.http: GET https://discord.com/api/v10/channels/1322833758176546866/messages with None has returned 200
+[2025-11-05 22:31:56] [DEBUG   ] discord.http: GET /channels/{channel_id}/messages has found its initial rate limit bucket hash (479c05630b7b353bb5c63f707eeef2ee).
+[2025-11-05 22:31:56] [DEBUG   ] discord.http: GET https://discord.com/api/v10/channels/1322833758176546866/messages has received [{'type': 0, 'content': 'test purr 5', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:01:55.686000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675512268783677', 'channel_id': '1322833758176546866', 'author': {'id': '1238128155802337354', 'username': 'master.animator', 'avatar': '174c1e4e12bc7051bb9b16c5ae183233', 'discriminator': '0', 'public_flags': 128, 'flags': 128, 'banner': None, 'accent_color': None, 'global_name': 'Master Animator', 'avatar_decoration_data': {'asset': 'a_617f585217021efeae67deda61fdc595', 'sku_id': '1423746348905136170', 'expires_at': 1767315600}, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'primary_guild': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}}, 'pinned': False, 'mention_everyone': False, 'tts': False}, {'type': 0, 'content': 'there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:01:45.436000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675469277302905', 'channel_id': '1322833758176546866', 'author': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'reactions': [{'emoji': {'id': None, 'name': '🍆'}, 'count': 1, 'count_details': {'burst': 0, 'normal': 1}, 'burst_colors': [], 'me_burst': False, 'burst_me': False, 'me': True, 'burst_count': 0}]}, {'type': 0, 'content': 'test set_role <@1071892566158614608> carl-bot', 'mentions': [{'id': '1071892566158614608', 'username': 'Co-ordle', 'avatar': '9fc5be0f6b9a447826e2f70abda888c8', 'discriminator': '0970', 'public_flags': 65536, 'flags': 65536, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:01:43.558000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675461400399983', 'channel_id': '1322833758176546866', 'author': {'id': '1238128155802337354', 'username': 'master.animator', 'avatar': '174c1e4e12bc7051bb9b16c5ae183233', 'discriminator': '0', 'public_flags': 128, 'flags': 128, 'banner': None, 'accent_color': None, 'global_name': 'Master Animator', 'avatar_decoration_data': {'asset': 'a_617f585217021efeae67deda61fdc595', 'sku_id': '1423746348905136170', 'expires_at': 1767315600}, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'primary_guild': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}}, 'pinned': False, 'mention_everyone': False, 'tts': False}, {'type': 0, 'content': 'there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:00:54.860000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675257146048746', 'channel_id': '1322833758176546866', 'author': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'reactions': [{'emoji': {'id': None, 'name': '🍆'}, 'count': 1, 'count_details': {'burst': 0, 'normal': 1}, 'burst_colors': [], 'me_burst': False, 'burst_me': False, 'me': True, 'burst_count': 0}]}, {'type': 0, 'content': 'test set_role <@1238128155802337354> carl-bot', 'mentions': [{'id': '1238128155802337354', 'username': 'master.animator', 'avatar': '174c1e4e12bc7051bb9b16c5ae183233', 'discriminator': '0', 'public_flags': 128, 'flags': 128, 'banner': None, 'accent_color': None, 'global_name': 'Master Animator', 'avatar_decoration_data': {'asset': 'a_617f585217021efeae67deda61fdc595', 'sku_id': '1423746348905136170', 'expires_at': 1767315600}, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'primary_guild': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}}], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:00:53.270000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675250476974081', 'channel_id': '1322833758176546866', 'author': {'id': '1238128155802337354', 'username': 'master.animator', 'avatar': '174c1e4e12bc7051bb9b16c5ae183233', 'discriminator': '0', 'public_flags': 128, 'flags': 128, 'banner': None, 'accent_color': None, 'global_name': 'Master Animator', 'avatar_decoration_data': {'asset': 'a_617f585217021efeae67deda61fdc595', 'sku_id': '1423746348905136170', 'expires_at': 1767315600}, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'primary_guild': {'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'tag': 'भारत', 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}}, 'pinned': False, 'mention_everyone': False, 'tts': False}, {'type': 0, 'content': 'there was an error ig... what i saw was 403 Forbidden (error code: 50013): Missing Permissions', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:00:05.895000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675051771953224', 'channel_id': '1322833758176546866', 'author': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'reactions': [{'emoji': {'id': None, 'name': '🍆'}, 'count': 1, 'count_details': {'burst': 0, 'normal': 1}, 'burst_colors': [], 'me_burst': False, 'burst_me': False, 'me': True, 'burst_count': 0}]}]
+[2025-11-05 22:31:57] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages/bulk-delete with {"messages":[1435675512268783677,1435675469277302905,1435675461400399983,1435675257146048746,1435675250476974081,1435675051771953224]} has returned 204
+[2025-11-05 22:31:57] [DEBUG   ] discord.http: POST /channels/{channel_id}/messages/bulk-delete has found its initial rate limit bucket hash (395d6cf0674e9291d994fd56de77ef96).
+[2025-11-05 22:31:57] [DEBUG   ] discord.http: A rate limit bucket (395d6cf0674e9291d994fd56de77ef96) has been exhausted. Pre-emptively rate limiting...
+[2025-11-05 22:31:57] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages/bulk-delete has received 
+[2025-11-05 22:31:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_DELETE_BULK', 's': 12, 'op': 0, 'd': {'ids': ['1435675512268783677', '1435675469277302905', '1435675461400399983', '1435675257146048746', '1435675250476974081', '1435675051771953224'], 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:57] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:57] [DEBUG   ] discord.client: Dispatching event raw_bulk_message_delete
+[2025-11-05 22:31:57] [DEBUG   ] discord.client: Dispatching event bulk_message_delete
+[2025-11-05 22:31:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_AUDIT_LOG_ENTRY_CREATE', 's': 13, 'op': 0, 'd': {'user_id': '1435576831255515236', 'target_id': '1322833758176546866', 'options': {'count': '6'}, 'id': '1435675518262313005', 'action_type': 73, 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:31:57] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:31:57] [DEBUG   ] discord.client: Dispatching event audit_log_entry_create
+[2025-11-05 22:32:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 14, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T17:02:00.443000+00:00', 'pinned': False, 'nonce': '14704453290259536829', 'mentions': [], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435675532221091942', 'flags': 0, 'embeds': [], 'edited_timestamp': None, 'content': 'deleted yo 5 messages and going too', 'components': [], 'channel_type': 0, 'channel_id': '1322833758176546866', 'author': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'discriminator': '4893', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 22:32:01] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages with {"content":"deleted yo 5 messages and going too","components":[],"nonce":"14704453290259536829","enforce_nonce":true,"tts":false} has returned 200
+[2025-11-05 22:32:01] [DEBUG   ] discord.http: POST https://discord.com/api/v10/channels/1322833758176546866/messages has received {'type': 0, 'content': 'deleted yo 5 messages and going too', 'mentions': [], 'mention_roles': [], 'attachments': [], 'embeds': [], 'timestamp': '2025-11-05T17:02:00.443000+00:00', 'edited_timestamp': None, 'flags': 0, 'components': [], 'id': '1435675532221091942', 'channel_id': '1322833758176546866', 'author': {'id': '1435576831255515236', 'username': 'Test_bot_bit', 'avatar': '5480e038198de3f1fc885fa87cd99dd3', 'discriminator': '4893', 'public_flags': 0, 'flags': 0, 'bot': True, 'banner': None, 'accent_color': None, 'global_name': None, 'avatar_decoration_data': None, 'collectibles': None, 'display_name_styles': None, 'banner_color': None, 'clan': None, 'primary_guild': None}, 'pinned': False, 'mention_everyone': False, 'tts': False, 'nonce': '14704453290259536829'}
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event command_completion
+[2025-11-05 22:32:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_REACTION_ADD', 's': 15, 'op': 0, 'd': {'user_id': '1435576831255515236', 'type': 0, 'message_id': '1435675532221091942', 'message_author_id': '1435576831255515236', 'member': {'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'emoji': {'name': '🍆', 'id': None}, 'channel_id': '1322833758176546866', 'burst': False, 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event raw_reaction_add
+[2025-11-05 22:32:01] [DEBUG   ] discord.client: Dispatching event reaction_add
+[2025-11-05 22:32:01] [DEBUG   ] discord.http: PUT https://discord.com/api/v10/channels/1322833758176546866/messages/1435675532221091942/reactions/%F0%9F%8D%86/@me with None has returned 204
+[2025-11-05 22:32:01] [DEBUG   ] discord.http: A rate limit bucket (acca06189c86c292e9013a444ec3184d) has been exhausted. Pre-emptively rate limiting...
+[2025-11-05 22:32:01] [DEBUG   ] discord.http: PUT https://discord.com/api/v10/channels/1322833758176546866/messages/1435675532221091942/reactions/%F0%9F%8D%86/@me has received 
+[2025-11-05 22:32:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_DELETE', 's': 16, 'op': 0, 'd': {'id': '1435675532221091942', 'channel_id': '1322833758176546866', 'guild_id': '1242103689230159935'}}
+[2025-11-05 22:32:04] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:32:04] [DEBUG   ] discord.client: Dispatching event raw_message_delete
+[2025-11-05 22:32:04] [DEBUG   ] discord.client: Dispatching event message_delete
+[2025-11-05 22:32:04] [DEBUG   ] discord.http: DELETE https://discord.com/api/v10/channels/1322833758176546866/messages/1435675532221091942 with None has returned 204
+[2025-11-05 22:32:04] [DEBUG   ] discord.http: DELETE /channels/{channel_id}/messages/{message_id}:sub-10-seconds has found its initial rate limit bucket hash (3df15bae86f6647dd4dfcbd5c6949480).
+[2025-11-05 22:32:04] [DEBUG   ] discord.http: DELETE https://discord.com/api/v10/channels/1322833758176546866/messages/1435675532221091942 has received 
+[2025-11-05 22:32:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:32:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:33:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:33:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:33:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:33:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:34:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:34:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:35:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:35:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:35:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:35:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:36:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:36:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:37:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:37:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:38:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:38:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:38:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:38:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:39:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:39:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:40:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:40:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:40:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:40:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:41:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:41:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:42:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:42:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:42:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:42:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:43:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:43:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:44:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:44:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:44:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:44:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:45:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:45:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:46:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:46:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:46:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:46:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:47:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:47:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:48:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:48:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:49:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:49:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:49:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:49:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:50:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:50:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:51:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:51:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:51:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:51:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:52:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:52:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:53:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 16.
+[2025-11-05 22:53:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:53:48] [DEBUG   ] discord.gateway: Received WSMessage(type=<WSMsgType.CLOSED: 257>, data=None, extra=None)
+[2025-11-05 22:53:48] [DEBUG   ] discord.gateway: Websocket closed with 1006, attempting a reconnect.
+[2025-11-05 22:53:48] [DEBUG   ] discord.client: Got a request to RESUME the websocket.
+[2025-11-05 22:53:48] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:48] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:48] [ERROR   ] discord.client: Attempting a reconnect in 1.88s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:53:51] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:51] [ERROR   ] discord.client: Attempting a reconnect in 2.05s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:53:53] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:53] [ERROR   ] discord.client: Attempting a reconnect in 5.25s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:53:58] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:58] [ERROR   ] discord.client: Attempting a reconnect in 0.37s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:53:58] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:53:58] [ERROR   ] discord.client: Attempting a reconnect in 28.90s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:54:27] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:54:27] [ERROR   ] discord.client: Attempting a reconnect in 35.25s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:55:03] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:55:03] [ERROR   ] discord.client: Attempting a reconnect in 109.09s
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\base_events.py", line 901, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\socket.py", line 976, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\Apps and Programs\New Folder\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 1076, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 779, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\client.py", line 734, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kislay\discordbotayo\ayo-env\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+[2025-11-05 22:56:53] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway-us-east1-b.discord.gg
+[2025-11-05 22:56:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-b-z5zc",{"micros":0.0}]']}}
+[2025-11-05 22:56:53] [DEBUG   ] discord.gateway: Shard ID None has sent the RESUME payload.
+[2025-11-05 22:56:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:56:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 9, 'd': False}
+[2025-11-05 22:56:54] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2025-11-05 22:56:55] [DEBUG   ] discord.client: Got a request to IDENTIFY the websocket.
+[2025-11-05 22:56:55] [DEBUG   ] discord.client: Dispatching event disconnect
+[2025-11-05 22:56:55] [DEBUG   ] discord.gateway: Created websocket connected to wss://gateway-us-east1-b.discord.gg
+[2025-11-05 22:56:55] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 10, 'd': {'heartbeat_interval': 41250, '_trace': ['["gateway-prd-arm-us-east1-b-4nv4",{"micros":0.0}]']}}
+[2025-11-05 22:57:00] [DEBUG   ] discord.gateway: Shard ID None has sent the IDENTIFY payload.
+[2025-11-05 22:57:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:57:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'READY', 's': 1, 'op': 0, 'd': {'v': 10, 'user_settings': {}, 'user': {'verified': True, 'username': 'Test_bot_bit', 'primary_guild': None, 'mfa_enabled': True, 'id': '1435576831255515236', 'global_name': None, 'flags': 0, 'email': None, 'discriminator': '4893', 'clan': None, 'bot': True, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'session_type': 'normal', 'session_id': '0c2dcd0eab20865344211212246ba9fc', 'resume_gateway_url': 'wss://gateway-us-east1-b.discord.gg', 'relationships': [], 'private_channels': [], 'presences': [], 'guilds': [{'unavailable': True, 'id': '1242103689230159935'}], 'guild_join_requests': [], 'geo_ordered_rtc_regions': ['india', 'dubai', 'hongkong', 'saudi-arabia', 'tel-aviv'], 'game_relationships': [], 'auth': {}, 'application': {'id': '1435576831255515236', 'flags': 565248}, '_trace': ['["gateway-prd-arm-us-east1-b-4nv4",{"micros":201743,"calls":["id_created",{"micros":642,"calls":[]},"session_lookup_time",{"micros":1480,"calls":[]},"session_lookup_finished",{"micros":9,"calls":[]},"discord-sessions-prd-2-169",{"micros":199308,"calls":["start_session",{"micros":171391,"calls":["discord-api-rpc-8456676c8-6mnfl",{"micros":98980,"calls":["get_user",{"micros":9269},"get_guilds",{"micros":9803},"send_scheduled_deletion_message",{"micros":24},"guild_join_requests",{"micros":442},"authorized_ip_coro",{"micros":18},"pending_payments",{"micros":51741},"apex_experiments",{"micros":7461},"user_activities",{"micros":7},"played_application_ids",{"micros":12},"linked_users",{"micros":6}]}]},"starting_guild_connect",{"micros":41,"calls":[]},"presence_started",{"micros":4195,"calls":[]},"guilds_started",{"micros":103,"calls":[]},"lobbies_started",{"micros":1,"calls":[]},"guilds_connect",{"micros":1,"calls":[]},"presence_connect",{"micros":23555,"calls":[]},"connect_finished",{"micros":23563,"calls":[]},"build_ready",{"micros":12,"calls":[]},"clean_ready",{"micros":0,"calls":[]},"optimize_ready",{"micros":1,"calls":[]},"split_ready",{"micros":0,"calls":[]}]}]}]']}}
+[2025-11-05 22:57:01] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:57:01] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 0c2dcd0eab20865344211212246ba9fc).
+[2025-11-05 22:57:01] [DEBUG   ] discord.client: Dispatching event connect
+[2025-11-05 22:57:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_CREATE', 's': 2, 'op': 0, 'd': {'channels': [{'version': 1716210996797, 'type': 4, 'position': 0, 'permission_overwrites': [], 'name': 'Text Channels', 'id': '1242103689687203941', 'flags': 0}, {'version': 1716210996804, 'type': 4, 'position': 0, 'permission_overwrites': [], 'name': 'Voice Channels', 'id': '1242103689687203942', 'flags': 0}, {'version': 1716210996839, 'user_limit': 0, 'type': 2, 'status': None, 'rtc_region': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [], 'parent_id': '1242103689687203942', 'name': 'General', 'last_message_id': '1316033767600554075', 'id': '1242103689687203944', 'icon_emoji': {'name': '🎙️', 'id': None}, 'flags': 0, 'bitrate': 64000}, {'version': 1731069197351, 'type': 4, 'position': 1, 'permission_overwrites': [], 'name': 'Content', 'id': '1304423499678355486', 'flags': 0}, {'version': 1735458554139, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 1, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'mitra-house', 'last_message_id': '1349566146797633597', 'id': '1315895254586621972', 'flags': 0}, {'version': 1735468002212, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 0, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'ganeral', 'last_pin_timestamp': '2024-12-29T10:26:42+00:00', 'last_message_id': '1435675532221091942', 'id': '1322833758176546866', 'flags': 0}, {'version': 1735458993380, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 4, 'permission_overwrites': [], 'parent_id': '1304423499678355486', 'name': 'owo', 'last_message_id': '1322877683368988702', 'id': '1322835638751596704', 'flags': 0}, {'version': 1740066612608, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 5, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'co-ordle', 'last_pin_timestamp': '2025-02-20T15:50:12+00:00', 'last_message_id': '1435509428060291152', 'id': '1342161212929998941', 'flags': 0}, {'version': 1741831897700, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 6, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'ai-gen', 'last_message_id': '1356288613846880298', 'id': '1349565536689852427', 'flags': 0}, {'version': 1742030116377, 'type': 0, 'topic': None, 'rate_limit_per_user': 0, 'position': 7, 'permission_overwrites': [], 'parent_id': '1242103689687203941', 'name': 'snowy-house', 'last_message_id': '1391868596011008063', 'id': '1350396926213750844', 'flags': 0}], 'system_channel_id': None, 'stickers': [], 'discovery_splash': None, 'application_command_counts': {}, 'voice_states': [], 'stage_instances': [], 'activity_instances': [], 'moderator_reporting': None, 'roles': [{'version': 1716210996782, 'unicode_emoji': None, 'tags': {}, 'position': 0, 'permissions': '2248473465835073', 'name': '@everyone', 'mentionable': False, 'managed': False, 'id': '1242103689230159935', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036943, 'unicode_emoji': None, 'tags': {'bot_id': '755582602366287882'}, 'position': 8, 'permissions': '412317248576', 'name': 'SnipeBot', 'mentionable': False, 'managed': True, 'id': '1279048195040608280', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036939, 'unicode_emoji': None, 'tags': {'bot_id': '235148962103951360'}, 'position': 7, 'permissions': '2088234230', 'name': 'carl-bot', 'mentionable': False, 'managed': True, 'id': '1281214439474855990', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036948, 'unicode_emoji': None, 'tags': {}, 'position': 10, 'permissions': '2108859006582783', 'name': 'Lovely onii chan', 'mentionable': False, 'managed': False, 'id': '1281218983801917534', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 16409343}, 'color': 16409343}, {'version': 1762362036937, 'unicode_emoji': None, 'tags': {}, 'position': 6, 'permissions': '17179869184', 'name': "Hokage's wifeyy", 'mentionable': False, 'managed': False, 'id': '1281219050583887984', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 7419530}, 'color': 7419530}, {'version': 1762362036933, 'unicode_emoji': None, 'tags': {}, 'position': 5, 'permissions': '0', 'name': '3', 'mentionable': False, 'managed': False, 'id': '1281219089771266058', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036926, 'unicode_emoji': None, 'tags': {}, 'position': 4, 'permissions': '0', 'name': '4', 'mentionable': False, 'managed': False, 'id': '1281221548224675993', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036945, 'unicode_emoji': None, 'tags': {}, 'position': 9, 'permissions': '1721826618638327', 'name': 'Gay but how he dating ahana?🤔', 'mentionable': False, 'managed': False, 'id': '1304445463612625046', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 15277667}, 'color': 15277667}, {'version': 1762362036922, 'unicode_emoji': None, 'tags': {'bot_id': '1268601574599426069'}, 'position': 3, 'permissions': '67584', 'name': 'Mitra', 'mentionable': False, 'managed': True, 'id': '1315895089117007887', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036952, 'unicode_emoji': None, 'tags': {}, 'position': 11, 'permissions': '0', 'name': 'One above all', 'mentionable': False, 'managed': False, 'id': '1316039653199183922', 'icon': None, 'hoist': True, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 15844367}, 'color': 15844367}, {'version': 1762362036918, 'unicode_emoji': None, 'tags': {'bot_id': '408785106942164992'}, 'position': 2, 'permissions': '277025754184', 'name': 'OwO', 'mentionable': False, 'managed': True, 'id': '1322865799664242774', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1741831863988, 'unicode_emoji': None, 'tags': {'bot_id': '1349562808131518494'}, 'position': 1, 'permissions': '8590395469', 'name': 'Beloved Generator', 'mentionable': False, 'managed': True, 'id': '1349565395152928885', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}, {'version': 1762362036954, 'unicode_emoji': None, 'tags': {'bot_id': '1435576831255515236'}, 'position': 12, 'permissions': '8', 'name': 'Test_bot_bit', 'mentionable': False, 'managed': True, 'id': '1435578903908323432', 'icon': None, 'hoist': False, 'flags': 0, 'colors': {'tertiary_color': None, 'secondary_color': None, 'primary_color': 0}, 'color': 0}], 'profile': None, 'members': [{'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'region': 'deprecated', 'explicit_content_filter': 0, 'afk_channel_id': None, 'emojis': [], 'default_message_notifications': 0, 'mfa_level': 0, 'id': '1242103689230159935', 'preferred_locale': 'en-US', 'rules_channel_id': None, 'home_header': None, 'owner_configured_content_level': None, 'name': "Master Animator's server", 'owner_id': '1238128155802337354', 'embedded_activities': [], 'premium_features': None, 'lazy': True, 'icon': None, 'presences': [], 'threads': [], 'inventory_settings': None, 'nsfw_level': 0, 'max_video_channel_users': 25, 'member_count': 10, 'incidents_data': None, 'splash': None, 'premium_subscription_count': 0, 'description': None, 'premium_tier': 0, 'safety_alerts_channel_id': None, 'banner': None, 'nsfw': False, 'latest_onboarding_question_id': None, 'afk_timeout': 300, 'max_stage_video_channel_users': 50, 'soundboard_sounds': [], 'premium_progress_bar_enabled': True, 'hub_type': None, 'guild_scheduled_events': [], 'public_updates_channel_id': None, 'large': False, 'system_channel_flags': 0, 'features': [], 'vanity_url_code': None, 'unavailable': False, 'application_id': None, 'version': 1744956096337, 'max_members': 25000000, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'verification_level': 0}}
+[2025-11-05 22:57:01] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:57:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'GUILD_MEMBERS_CHUNK', 's': 3, 'op': 0, 'd': {'nonce': '717eadea8689db424637b39764f6cdd8', 'members': [{'user': {'username': 'Carl-bot', 'public_flags': 65536, 'primary_guild': None, 'id': '235148962103951360', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '1536', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'ed3dac3b6e7a851df781632a4295fcb9'}, 'roles': ['1281214439474855990'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-09-05T11:28:46.284000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'OwO', 'public_flags': 65536, 'primary_guild': None, 'id': '408785106942164992', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '8456', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '1a449430e3a9a830efebb8c57917f943'}, 'roles': ['1322865799664242774'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-12-29T09:56:24.376000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'SnipeBot', 'public_flags': 65536, 'primary_guild': None, 'id': '755582602366287882', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '3414', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '6cb66be3b798ef385d142f73ec26bcf9'}, 'roles': ['1279048195040608280'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-08-30T12:00:53.354000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Co-ordle', 'public_flags': 65536, 'primary_guild': None, 'id': '1071892566158614608', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '0970', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '9fc5be0f6b9a447826e2f70abda888c8'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-02-20T15:48:51.727000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'master.animator', 'public_flags': 128, 'primary_guild': {'tag': 'भारत', 'identity_guild_id': '1110487346194948198', 'identity_enabled': True, 'badge': '5bd5e8bbfabd43ec8e90d368cd5ce3bb'}, 'id': '1238128155802337354', 'global_name': 'Master Animator', 'display_name_styles': None, 'display_name': 'Master Animator', 'discriminator': '0', 'collectibles': None, 'bot': False, 'avatar_decoration_data': {'sku_id': '1423746348905136170', 'expires_at': 1767315600, 'asset': 'a_617f585217021efeae67deda61fdc595'}, 'avatar': '174c1e4e12bc7051bb9b16c5ae183233'}, 'roles': ['1316039653199183922'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-05-20T13:16:36.703000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Mitra', 'public_flags': 0, 'primary_guild': None, 'id': '1268601574599426069', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '2407', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': 'e7b191840c9b5be363b651c57f5723c3'}, 'roles': ['1315895089117007887'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2024-12-10T04:17:17.486000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Snowella', 'public_flags': 65536, 'primary_guild': None, 'id': '1313059697418309702', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '3770', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '0f24b1849318e25a94b3a5bcfb13e189'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-15T09:19:23.164000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Pictora', 'public_flags': 0, 'primary_guild': None, 'id': '1327998539183165523', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '6436', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '1ff5838bd093a1287be134ed15ef4806'}, 'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-26T03:14:22.310108+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Beloved Generator', 'public_flags': 0, 'primary_guild': None, 'id': '1349562808131518494', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '9222', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': None}, 'roles': ['1349565395152928885'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-03-13T02:11:04.003000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, {'user': {'username': 'Test_bot_bit', 'public_flags': 0, 'primary_guild': None, 'id': '1435576831255515236', 'global_name': None, 'display_name_styles': None, 'display_name': None, 'discriminator': '4893', 'collectibles': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '5480e038198de3f1fc885fa87cd99dd3'}, 'roles': ['1435578903908323432'], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-11-05T10:38:02.538000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}], 'guild_id': '1242103689230159935', 'chunk_index': 0, 'chunk_count': 1}}
+[2025-11-05 22:57:01] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 22:57:01] [DEBUG   ] discord.state: Processed a chunk for 10 members in guild ID 1242103689230159935.
+[2025-11-05 22:57:03] [DEBUG   ] discord.client: Dispatching event guild_available
+[2025-11-05 22:57:03] [DEBUG   ] discord.client: Dispatching event ready
+[2025-11-05 22:57:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 22:57:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:58:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 22:58:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:58:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 22:58:59] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 22:59:40] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 22:59:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:00:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:00:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:01:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:01:03] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:01:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:01:44] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:02:25] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:02:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:03:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:03:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:03:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:03:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:04:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:04:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:05:10] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:05:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:05:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:05:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:06:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:06:33] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:07:14] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:07:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:07:55] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:07:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:08:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:08:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:09:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:09:18] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:09:59] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:10:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:10:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:10:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:11:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:11:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:12:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:12:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:12:44] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:12:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:13:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:13:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:14:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:14:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:14:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:14:48] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:15:29] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:15:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:16:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:16:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:16:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:16:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:17:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:17:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:18:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:18:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:18:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:18:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:19:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:19:37] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:20:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:20:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:21:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:21:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:21:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:21:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:22:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:22:22] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:23:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:23:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:23:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:23:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:24:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:24:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:25:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:25:07] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:25:48] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:25:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:26:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:26:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:27:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:27:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:27:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:27:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:28:33] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:28:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:29:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:29:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:29:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:29:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:30:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:30:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:31:18] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 3.
+[2025-11-05 23:31:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:31:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_DELETE', 's': 4, 'op': 0, 'd': {'id': '1435509428060291152', 'channel_id': '1342161212929998941', 'guild_id': '1242103689230159935'}}
+[2025-11-05 23:31:50] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 23:31:50] [DEBUG   ] discord.client: Dispatching event raw_message_delete
+[2025-11-05 23:31:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 5, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T18:01:51.563000+00:00', 'pinned': False, 'mentions': [], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-02-20T15:48:51.727000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435690594470072371', 'flags': 0, 'embeds': [{'type': 'rich', 'title': 'Co-ordle for <t:1762322400:f>', 'id': '1435690595241951414', 'footer': {'text': 'Join our support server discord.gg/rQaAmqPezY | Co-ordle created by @egg.e', 'proxy_icon_url': 'https://images-ext-1.discordapp.net/external/1yCIkKs_jYGgMrALidUFZpWGwnFj9mZKfukgaoIihVk/https/cdn.discordapp.com/avatars/1059079354895831100/17f6f1815b1e493fc8d088c9ae8e153e.png', 'icon_url': 'https://cdn.discordapp.com/avatars/1059079354895831100/17f6f1815b1e493fc8d088c9ae8e153e.png'}, 'fields': [{'value': '<:white_q:943999123873480734><:white_w:944007064823414804><:white_e:943584158981181571><:white_r:944002493883506748><:white_t:944004166991360051><:white_y:944009044329386044><:white_u:944005453107585034><:white_i:943589728085737493><:white_o:943997307672723477><:white_p:943998336803958815>\n<:white_a:943580327530618880><:white_s:944003249348964362><:white_d:943582764299608144><:white_f:943585496276299876><:white_g:943587326129475584><:white_h:943588575289692200><:white_j:943590697724936263><:white_k:943591676683890719><:white_l:943912028442095646><:gray_square:950885958709026827>\n<:gray_square:950885958709026827><:white_z:944010125604167740><:white_x:944008198405369886><:white_c:943581386273595493><:white_v:944006210867318885><:white_b:943579259983786054><:white_n:943996275894935573><:white_m:943913391175659580><:gray_square:950885958709026827><:gray_square:950885958709026827>', 'name': '\u200e', 'inline': False}, {'value': 'Time is up! The solution was `SPRUCE`', 'name': '\u200e', 'inline': False}, {'value': "Don't know how to play? Type `!rules` for detailed instructions", 'name': '\u200e', 'inline': False}], 'color': 14495300}], 'edited_timestamp': None, 'content': '', 'components': [], 'channel_type': 0, 'channel_id': '1342161212929998941', 'author': {'username': 'Co-ordle', 'public_flags': 65536, 'primary_guild': None, 'id': '1071892566158614608', 'global_name': None, 'display_name_styles': None, 'discriminator': '0970', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '9fc5be0f6b9a447826e2f70abda888c8'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 23:31:52] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 23:31:52] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 23:31:52] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': 'MESSAGE_CREATE', 's': 6, 'op': 0, 'd': {'type': 0, 'tts': False, 'timestamp': '2025-11-05T18:01:52.295000+00:00', 'pinned': False, 'mentions': [], 'mention_roles': [], 'mention_everyone': False, 'member': {'roles': [], 'premium_since': None, 'pending': False, 'nick': None, 'mute': False, 'joined_at': '2025-02-20T15:48:51.727000+00:00', 'flags': 0, 'deaf': False, 'communication_disabled_until': None, 'banner': None, 'avatar': None}, 'id': '1435690597540167880', 'flags': 0, 'embeds': [{'type': 'rich', 'title': 'Co-ordle for <t:1762365600:f>', 'id': '1435690598182158346', 'footer': {'text': 'Join our support server discord.gg/rQaAmqPezY | Co-ordle created by @egg.e', 'proxy_icon_url': 'https://images-ext-1.discordapp.net/external/1yCIkKs_jYGgMrALidUFZpWGwnFj9mZKfukgaoIihVk/https/cdn.discordapp.com/avatars/1059079354895831100/17f6f1815b1e493fc8d088c9ae8e153e.png', 'icon_url': 'https://cdn.discordapp.com/avatars/1059079354895831100/17f6f1815b1e493fc8d088c9ae8e153e.png'}, 'fields': [{'value': '<:white_q:943999123873480734><:white_w:944007064823414804><:white_e:943584158981181571><:white_r:944002493883506748><:white_t:944004166991360051><:white_y:944009044329386044><:white_u:944005453107585034><:white_i:943589728085737493><:white_o:943997307672723477><:white_p:943998336803958815>\n<:white_a:943580327530618880><:white_s:944003249348964362><:white_d:943582764299608144><:white_f:943585496276299876><:white_g:943587326129475584><:white_h:943588575289692200><:white_j:943590697724936263><:white_k:943591676683890719><:white_l:943912028442095646><:gray_square:950885958709026827>\n<:gray_square:950885958709026827><:white_z:944010125604167740><:white_x:944008198405369886><:white_c:943581386273595493><:white_v:944006210867318885><:white_b:943579259983786054><:white_n:943996275894935573><:white_m:943913391175659580><:gray_square:950885958709026827><:gray_square:950885958709026827>', 'name': '\u200e', 'inline': False}, {'value': '`9` guesses remaining\nTime runs out <t:1762408800:R>', 'name': '\u200e', 'inline': False}, {'value': "Don't know how to play? Type `!rules` for detailed instructions", 'name': '\u200e', 'inline': False}], 'description': '**`1.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`2.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`3.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`4.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`5.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`6.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`7.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`8.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>\n**`9.`** <:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402><:white_square:946958839192891402>', 'color': 16632664}], 'edited_timestamp': None, 'content': '', 'components': [], 'channel_type': 0, 'channel_id': '1342161212929998941', 'author': {'username': 'Co-ordle', 'public_flags': 65536, 'primary_guild': None, 'id': '1071892566158614608', 'global_name': None, 'display_name_styles': None, 'discriminator': '0970', 'collectibles': None, 'clan': None, 'bot': True, 'avatar_decoration_data': None, 'avatar': '9fc5be0f6b9a447826e2f70abda888c8'}, 'attachments': [], 'guild_id': '1242103689230159935'}}
+[2025-11-05 23:31:52] [DEBUG   ] discord.client: Dispatching event socket_event_type
+[2025-11-05 23:31:52] [DEBUG   ] discord.client: Dispatching event message
+[2025-11-05 23:32:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:32:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:32:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:32:41] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:33:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:33:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:34:03] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:34:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:34:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:34:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:35:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:35:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:36:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:36:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:36:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:36:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:37:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:37:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:38:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:38:11] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:38:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:38:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:39:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:39:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:40:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:40:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:40:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:40:56] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:41:37] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:41:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:42:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:42:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:43:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:43:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:43:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:43:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:44:22] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:44:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:45:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:45:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:45:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:45:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:46:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:46:26] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:47:07] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:47:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:47:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:47:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:48:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:48:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:49:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:49:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:49:52] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:49:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:50:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:50:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:51:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:51:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:51:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:51:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:52:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:52:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:53:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:53:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:54:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:54:00] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:54:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:54:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:55:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:55:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:56:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:56:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:56:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:56:45] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:57:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:57:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:58:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:58:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:58:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:58:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-05 23:59:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-05 23:59:30] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:00:11] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:00:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:00:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:00:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:01:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:01:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:02:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:02:15] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:02:56] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:02:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:03:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:03:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:04:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:04:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:05:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:05:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:05:41] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:05:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:06:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:06:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:07:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:07:04] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:07:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:07:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:08:26] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:08:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:09:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:09:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:09:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:09:49] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:10:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:10:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:11:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:11:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:11:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:11:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:12:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:12:34] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:13:15] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:13:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:13:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:13:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:14:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:14:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:15:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:15:19] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:16:00] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:16:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:16:42] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:16:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:17:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:17:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:18:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:18:05] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:18:45] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:18:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:19:27] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:19:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:20:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:20:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:20:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:20:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:21:30] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:21:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:22:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:22:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:22:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:22:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:23:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:23:35] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:24:16] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:24:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:24:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:24:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:25:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:25:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:26:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:26:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:27:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:27:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:27:42] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:27:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:28:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:28:23] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:29:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:29:05] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:29:46] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:29:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:30:27] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:30:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:31:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:31:08] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:31:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:31:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:32:31] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:32:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:33:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:33:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:33:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:33:53] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:34:34] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:34:35] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:35:16] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:35:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:35:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:35:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:36:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:36:38] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:37:19] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:37:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:38:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:38:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:38:42] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:38:42] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:39:23] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:39:24] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:40:04] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:40:05] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:40:46] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:40:46] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:41:27] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:41:27] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:42:08] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:42:09] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:42:49] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:42:50] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:43:31] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:43:31] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:44:12] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:44:12] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:44:53] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:44:54] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:45:35] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:45:35] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:46:16] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:46:16] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:46:57] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:46:57] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:47:38] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:47:39] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:48:20] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:48:20] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
+[2025-11-06 00:49:01] [DEBUG   ] discord.gateway: Keeping shard ID None websocket alive with sequence 6.
+[2025-11-06 00:49:01] [DEBUG   ] discord.gateway: For Shard ID None: WebSocket Event: {'t': None, 's': None, 'op': 11, 'd': None}
